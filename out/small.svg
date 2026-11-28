@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">小图 · 全市</title>
+  <desc id="map-desc">云川市；4 个标签已绘制，16 个按层级或避让隐藏。</desc>
+  <defs><style><![CDATA[
+    .map-label { paint-order: stroke fill; stroke: #fffdf6; stroke-width: 3px; stroke-linejoin: round; }
+    .map-label.tier-primary { letter-spacing: 0.5px; }
+    .legend-text { font-family: 'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif; fill: #263238; }
+  ]]></style></defs>
+  <rect width="100%" height="100%" fill="#f2eee2"/>
+  <g id="map-features">
+    <path data-feature="north-district" d="M 198.00 211.50 L 562.00 211.50 L 562.00 42.50 L 198.00 42.50 Z" fill="#d6c6a5" fill-opacity="0.22" stroke="#d6c6a5" stroke-opacity="0.22" stroke-width="1.00"/>
+    <path data-feature="old-district" d="M 237.00 348.00 L 360.50 348.00 L 360.50 224.50 L 237.00 224.50 Z" fill="#d6c6a5" fill-opacity="0.22" stroke="#d6c6a5" stroke-opacity="0.22" stroke-width="1.00"/>
+    <path data-feature="east-district" d="M 471.00 322.00 L 646.50 322.00 L 646.50 166.00 L 471.00 166.00 Z" fill="#d6c6a5" fill-opacity="0.22" stroke="#d6c6a5" stroke-opacity="0.22" stroke-width="1.00"/>
+    <path data-feature="yun-river" d="M 281.20 484.50 L 322.80 484.50 L 350.10 383.10 L 335.80 299.90 L 304.60 218.00 L 272.10 130.90 L 253.90 42.50 L 213.60 42.50 L 239.60 141.30 L 276.00 228.40 L 300.70 312.90 L 312.40 390.90 Z" fill="#9cc9df" fill-opacity="0.62" stroke="#9cc9df" stroke-opacity="0.62" stroke-width="1.00"/>
+    <path data-feature="central-park" d="M 415.10 316.80 L 473.60 316.80 L 473.60 280.40 L 415.10 280.40 Z" fill="#afc99a" fill-opacity="0.55" stroke="#afc99a" stroke-opacity="0.55" stroke-width="1.00"/>
+    <path data-feature="riverside-park" d="M 294.20 240.10 L 335.80 244.00 L 348.80 214.10 L 308.50 206.30 Z" fill="#afc99a" fill-opacity="0.55" stroke="#afc99a" stroke-opacity="0.55" stroke-width="1.00"/>
+    <path data-feature="central-avenue" d="M 380.00 484.50 L 380.00 42.50" fill="none" stroke="#d45d3e" stroke-opacity="1.00" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="river-expressway" d="M 243.50 42.50 L 266.90 117.90 L 304.60 210.20 L 342.30 323.30 L 367.00 484.50" fill="none" stroke="#d45d3e" stroke-opacity="1.00" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="north-ring" d="M 133.00 166.00 L 627.00 166.00" fill="none" stroke="#d45d3e" stroke-opacity="1.00" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="east-road" d="M 516.50 484.50 L 516.50 42.50" fill="none" stroke="#d45d3e" stroke-opacity="1.00" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="west-road" d="M 198.00 393.50 L 237.00 94.50" fill="none" stroke="#d45d3e" stroke-opacity="1.00" stroke-width="5.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="wutong-street" d="M 380.00 231.00 L 471.00 211.50 L 549.00 237.50" fill="none" stroke="#aaa69d" stroke-opacity="1.00" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="academy-lane" d="M 328.00 328.50 L 419.00 315.50" fill="none" stroke="#aaa69d" stroke-opacity="1.00" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+    <path data-feature="harbor-road" d="M 354.00 393.50 L 471.00 400.00" fill="none" stroke="#aaa69d" stroke-opacity="1.00" stroke-width="1.80" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle data-feature="city" cx="380.00" cy="270.00" r="3.50" fill="#30353a" fill-opacity="1.00"/>
+    <circle data-feature="north-bank" cx="406.00" cy="146.50" r="3.50" fill="#30353a" fill-opacity="1.00"/>
+    <circle data-feature="qingliu" cx="497.00" cy="192.00" r="3.50" fill="#30353a" fill-opacity="1.00"/>
+    <circle data-feature="south-port" cx="380.00" cy="390.90" r="3.50" fill="#30353a" fill-opacity="1.00"/>
+    <circle data-feature="old-town" cx="282.50" cy="276.50" r="3.50" fill="#30353a" fill-opacity="1.00"/>
+    <circle data-feature="university" cx="328.00" cy="215.40" r="3.50" fill="#30353a" fill-opacity="1.00"/>
+    <circle data-feature="station" cx="445.00" cy="224.50" r="2.80" fill="#795b8f" fill-opacity="1.00"/>
+    <circle data-feature="museum" cx="451.50" cy="289.50" r="2.80" fill="#795b8f" fill-opacity="1.00"/>
+    <circle data-feature="bookshop" cx="454.10" cy="288.20" r="2.80" fill="#795b8f" fill-opacity="1.00"/>
+    <circle data-feature="plaza" cx="360.50" cy="211.50" r="2.80" fill="#795b8f" fill-opacity="1.00"/>
+    <circle data-feature="wharf" cx="334.50" cy="385.70" r="2.80" fill="#795b8f" fill-opacity="1.00"/>
+  </g>
+  <g id="map-labels">
+    <text class="map-label tier-primary" data-feature="city" data-layer="place" data-tier="primary" data-world-x="2600.0000" data-world-y="1650.0000" data-screen-x="380.00" data-screen-y="270.00" x="380.00" y="270.00" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="30.00" font-weight="700" fill="#20262b" letter-spacing="1.00">云川市</text>
+    <text class="map-label tier-primary" data-feature="yun-river" data-layer="water" data-tier="primary" data-world-x="2100.0000" data-world-y="2250.0000" data-screen-x="315.00" data-screen-y="192.00" x="315.00" y="192.00" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="26.00" font-weight="700" fill="#20262b" letter-spacing="0.00">云川江</text>
+    <text class="map-label tier-primary" data-feature="central-avenue" data-layer="arterial" data-tier="primary" data-world-x="2600.0000" data-world-y="1150.0000" data-screen-x="380.00" data-screen-y="335.00" x="394.00" y="335.00" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="26.00" font-weight="700" fill="#20262b" letter-spacing="0.00">中央大道</text>
+    <text class="map-label tier-primary" data-feature="river-expressway" data-layer="arterial" data-tier="primary" data-world-x="1550.0000" data-world-y="2650.0000" data-screen-x="243.50" data-screen-y="140.00" x="219.50" y="140.00" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans CJK SC','Source Han Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="26.00" font-weight="700" fill="#20262b" letter-spacing="0.00">滨河快速路</text>
+  </g>
+  <g id="layer-legend" transform="translate(16.00 332.00)">
+    <rect x="0" y="0" width="218.00" height="192.00" rx="10" fill="#fffef9" fill-opacity="0.95" stroke="#d8d2c2"/>
+    <text class="legend-text" x="12" y="21" font-size="14" font-weight="700">图层图例</text>
+    <text class="legend-text" x="206.00" y="21" text-anchor="end" font-size="10" fill="#6b6f76">仅主层级</text>
+    <g data-legend-layer="district" data-visible-labels="0" data-hidden-labels="0">
+      <rect x="12" y="43.50" width="14" height="10" rx="2" fill="#d6c6a5" fill-opacity="0.7"/>
+      <text class="legend-text" x="34" y="48.50" font-size="11">行政区</text>
+      <text class="legend-text" x="206.00" y="48.50" text-anchor="end" font-size="10" fill="#6b6f76">0/0</text>
+    </g>
+    <g data-legend-layer="water" data-visible-labels="1" data-hidden-labels="0">
+      <rect x="12" y="64.50" width="14" height="10" rx="2" fill="#9cc9df" fill-opacity="0.7"/>
+      <text class="legend-text" x="34" y="69.50" font-size="11">水系</text>
+      <text class="legend-text" x="206.00" y="69.50" text-anchor="end" font-size="10" fill="#6b6f76">1/1</text>
+    </g>
+    <g data-legend-layer="park" data-visible-labels="0" data-hidden-labels="0">
+      <rect x="12" y="85.50" width="14" height="10" rx="2" fill="#afc99a" fill-opacity="0.7"/>
+      <text class="legend-text" x="34" y="90.50" font-size="11">绿地</text>
+      <text class="legend-text" x="206.00" y="90.50" text-anchor="end" font-size="10" fill="#6b6f76">0/0</text>
+    </g>
+    <g data-legend-layer="arterial" data-visible-labels="2" data-hidden-labels="3">
+      <line x1="12" y1="111.50" x2="26" y2="111.50" stroke="#d45d3e" stroke-width="5.00"/>
+      <text class="legend-text" x="34" y="111.50" font-size="11">主干道</text>
+      <text class="legend-text" x="206.00" y="111.50" text-anchor="end" font-size="10" fill="#6b6f76">2/5</text>
+    </g>
+    <g data-legend-layer="local-road" data-visible-labels="0" data-hidden-labels="3">
+      <line x1="12" y1="132.50" x2="26" y2="132.50" stroke="#aaa69d" stroke-width="1.80"/>
+      <text class="legend-text" x="34" y="132.50" font-size="11">支路</text>
+      <text class="legend-text" x="206.00" y="132.50" text-anchor="end" font-size="10" fill="#6b6f76">0/3</text>
+    </g>
+    <g data-legend-layer="place" data-visible-labels="1" data-hidden-labels="5">
+      <circle cx="19" cy="153.50" r="4" fill="#30353a"/>
+      <text class="legend-text" x="34" y="153.50" font-size="11">地名</text>
+      <text class="legend-text" x="206.00" y="153.50" text-anchor="end" font-size="10" fill="#6b6f76">1/6</text>
+    </g>
+    <g data-legend-layer="poi" data-visible-labels="0" data-hidden-labels="5">
+      <circle cx="19" cy="174.50" r="4" fill="#795b8f"/>
+      <text class="legend-text" x="34" y="174.50" font-size="11">兴趣点</text>
+      <text class="legend-text" x="206.00" y="174.50" text-anchor="end" font-size="10" fill="#6b6f76">0/5</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1709 @@
+{
+  "map": "云川市",
+  "views": [
+    {
+      "view": {
+        "id": "large",
+        "title": "大图 · 城市核心",
+        "tier": "large",
+        "width": 1180,
+        "height": 820,
+        "center": {
+          "x": 2600,
+          "y": 1650
+        },
+        "pixelsPerWorldUnit": 0.35,
+        "background": "#f2eee2",
+        "labelCollisionPadding": 6
+      },
+      "labels": [
+        {
+          "featureId": "city",
+          "layer": "place",
+          "text": "云川市",
+          "tier": "primary",
+          "priority": 1000,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 1650
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 590,
+            "y": 410
+          },
+          "box": {
+            "x": 543.5,
+            "y": 392,
+            "width": 93,
+            "height": 36
+          },
+          "metrics": {
+            "width": 93,
+            "height": 36,
+            "baseline": 24
+          },
+          "style": {
+            "fontSize": 30,
+            "weight": 700,
+            "letterSpacing": 1
+          }
+        },
+        {
+          "featureId": "yun-river",
+          "layer": "water",
+          "text": "云川江",
+          "tier": "primary",
+          "priority": 920,
+          "worldAnchor": {
+            "x": 2100,
+            "y": 2250
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 415,
+            "y": 200
+          },
+          "box": {
+            "x": 376,
+            "y": 184.4,
+            "width": 78,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 78,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "central-avenue",
+          "layer": "arterial",
+          "text": "中央大道",
+          "tier": "primary",
+          "priority": 800,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 1150
+          },
+          "offsetPixels": {
+            "x": 14,
+            "y": 0
+          },
+          "anchor": {
+            "x": 590,
+            "y": 585
+          },
+          "box": {
+            "x": 552,
+            "y": 569.4,
+            "width": 104,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 104,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "river-expressway",
+          "layer": "arterial",
+          "text": "滨河快速路",
+          "tier": "primary",
+          "priority": 760,
+          "worldAnchor": {
+            "x": 1550,
+            "y": 2650
+          },
+          "offsetPixels": {
+            "x": -24,
+            "y": 0
+          },
+          "anchor": {
+            "x": 222.5,
+            "y": 60
+          },
+          "box": {
+            "x": 133.5,
+            "y": 44.4,
+            "width": 130,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 130,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "north-bank",
+          "layer": "place",
+          "text": "北岸区",
+          "tier": "secondary",
+          "priority": 610,
+          "worldAnchor": {
+            "x": 2800,
+            "y": 2600
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 660,
+            "y": 77.5
+          },
+          "box": {
+            "x": 633,
+            "y": 66.7,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "qingliu",
+          "layer": "place",
+          "text": "青柳区",
+          "tier": "secondary",
+          "priority": 580,
+          "worldAnchor": {
+            "x": 3500,
+            "y": 2250
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 905,
+            "y": 200
+          },
+          "box": {
+            "x": 878,
+            "y": 189.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "south-port",
+          "layer": "place",
+          "text": "南港",
+          "tier": "secondary",
+          "priority": 560,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 720
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 590,
+            "y": 735.5
+          },
+          "box": {
+            "x": 572,
+            "y": 724.7,
+            "width": 36,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 36,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "north-ring",
+          "layer": "arterial",
+          "text": "北环大道",
+          "tier": "secondary",
+          "priority": 520,
+          "worldAnchor": {
+            "x": 3450,
+            "y": 2480
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 887.5,
+            "y": 119.5
+          },
+          "box": {
+            "x": 851.5,
+            "y": 108.7,
+            "width": 72,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 72,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "east-road",
+          "layer": "arterial",
+          "text": "东港路",
+          "tier": "secondary",
+          "priority": 500,
+          "worldAnchor": {
+            "x": 3690,
+            "y": 2050
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 971.5,
+            "y": 270
+          },
+          "box": {
+            "x": 944.5,
+            "y": 259.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "station",
+          "layer": "poi",
+          "text": "云川站",
+          "tier": "secondary",
+          "priority": 500,
+          "worldAnchor": {
+            "x": 3100,
+            "y": 2000
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 765,
+            "y": 287.5
+          },
+          "box": {
+            "x": 738,
+            "y": 276.7,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "west-road",
+          "layer": "arterial",
+          "text": "西山路",
+          "tier": "secondary",
+          "priority": 460,
+          "worldAnchor": {
+            "x": 1360,
+            "y": 1850
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 156,
+            "y": 340
+          },
+          "box": {
+            "x": 129,
+            "y": 329.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "old-town",
+          "layer": "place",
+          "text": "旧城",
+          "tier": "tertiary",
+          "priority": 320,
+          "worldAnchor": {
+            "x": 1850,
+            "y": 1600
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 327.5,
+            "y": 427.5
+          },
+          "box": {
+            "x": 314.5,
+            "y": 419.7,
+            "width": 26,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 26,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        },
+        {
+          "featureId": "academy-lane",
+          "layer": "local-road",
+          "text": "书院巷",
+          "tier": "tertiary",
+          "priority": 220,
+          "worldAnchor": {
+            "x": 2550,
+            "y": 1250
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 572.5,
+            "y": 550
+          },
+          "box": {
+            "x": 553,
+            "y": 542.2,
+            "width": 39,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 39,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        },
+        {
+          "featureId": "harbor-road",
+          "layer": "local-road",
+          "text": "港前路",
+          "tier": "tertiary",
+          "priority": 210,
+          "worldAnchor": {
+            "x": 2850,
+            "y": 680
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 677.5,
+            "y": 749.5
+          },
+          "box": {
+            "x": 658,
+            "y": 741.7,
+            "width": 39,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 39,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        },
+        {
+          "featureId": "museum",
+          "layer": "poi",
+          "text": "云川博物馆",
+          "tier": "tertiary",
+          "priority": 190,
+          "worldAnchor": {
+            "x": 3150,
+            "y": 1500
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 782.5,
+            "y": 462.5
+          },
+          "box": {
+            "x": 750,
+            "y": 454.7,
+            "width": 65,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 65,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        },
+        {
+          "featureId": "university",
+          "layer": "place",
+          "text": "云川大学",
+          "tier": "tertiary",
+          "priority": 180,
+          "worldAnchor": {
+            "x": 2200,
+            "y": 2070
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 450,
+            "y": 263
+          },
+          "box": {
+            "x": 424,
+            "y": 255.2,
+            "width": 52,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 52,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        },
+        {
+          "featureId": "plaza",
+          "layer": "poi",
+          "text": "市民广场",
+          "tier": "tertiary",
+          "priority": 170,
+          "worldAnchor": {
+            "x": 2450,
+            "y": 2100
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 537.5,
+            "y": 252.5
+          },
+          "box": {
+            "x": 511.5,
+            "y": 244.7,
+            "width": 52,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 52,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        },
+        {
+          "featureId": "wharf",
+          "layer": "poi",
+          "text": "云川码头",
+          "tier": "tertiary",
+          "priority": 150,
+          "worldAnchor": {
+            "x": 2250,
+            "y": 760
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 467.5,
+            "y": 721.5
+          },
+          "box": {
+            "x": 441.5,
+            "y": 713.7,
+            "width": 52,
+            "height": 15.6
+          },
+          "metrics": {
+            "width": 52,
+            "height": 15.6,
+            "baseline": 10.4
+          },
+          "style": {
+            "fontSize": 13,
+            "weight": 500
+          }
+        }
+      ],
+      "hiddenLabels": [
+        {
+          "featureId": "wutong-street",
+          "layer": "local-road",
+          "text": "梧桐街",
+          "tier": "tertiary",
+          "priority": 230,
+          "worldAnchor": {
+            "x": 3020,
+            "y": 2050
+          },
+          "reason": "collision"
+        },
+        {
+          "featureId": "bookshop",
+          "layer": "poi",
+          "text": "云川书店",
+          "tier": "tertiary",
+          "priority": 120,
+          "worldAnchor": {
+            "x": 3170,
+            "y": 1510
+          },
+          "reason": "collision"
+        }
+      ],
+      "legend": [
+        {
+          "layer": "district",
+          "name": "行政区",
+          "color": "#d6c6a5",
+          "kind": "polygon",
+          "totalLabels": 0,
+          "visibleLabels": 0,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "water",
+          "name": "水系",
+          "color": "#9cc9df",
+          "kind": "polygon",
+          "totalLabels": 1,
+          "visibleLabels": 1,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "park",
+          "name": "绿地",
+          "color": "#afc99a",
+          "kind": "polygon",
+          "totalLabels": 0,
+          "visibleLabels": 0,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "arterial",
+          "name": "主干道",
+          "color": "#d45d3e",
+          "kind": "polyline",
+          "totalLabels": 5,
+          "visibleLabels": 5,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "local-road",
+          "name": "支路",
+          "color": "#aaa69d",
+          "kind": "polyline",
+          "totalLabels": 3,
+          "visibleLabels": 2,
+          "hiddenLabels": 1
+        },
+        {
+          "layer": "place",
+          "name": "地名",
+          "color": "#30353a",
+          "kind": "point",
+          "totalLabels": 6,
+          "visibleLabels": 6,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "poi",
+          "name": "兴趣点",
+          "color": "#795b8f",
+          "kind": "point",
+          "totalLabels": 5,
+          "visibleLabels": 4,
+          "hiddenLabels": 1
+        }
+      ]
+    },
+    {
+      "view": {
+        "id": "medium",
+        "title": "中图 · 城区",
+        "tier": "medium",
+        "width": 980,
+        "height": 680,
+        "center": {
+          "x": 2600,
+          "y": 1650
+        },
+        "pixelsPerWorldUnit": 0.22,
+        "background": "#f2eee2",
+        "labelCollisionPadding": 6
+      },
+      "labels": [
+        {
+          "featureId": "city",
+          "layer": "place",
+          "text": "云川市",
+          "tier": "primary",
+          "priority": 1000,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 1650
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 490,
+            "y": 340
+          },
+          "box": {
+            "x": 443.5,
+            "y": 322,
+            "width": 93,
+            "height": 36
+          },
+          "metrics": {
+            "width": 93,
+            "height": 36,
+            "baseline": 24
+          },
+          "style": {
+            "fontSize": 30,
+            "weight": 700,
+            "letterSpacing": 1
+          }
+        },
+        {
+          "featureId": "yun-river",
+          "layer": "water",
+          "text": "云川江",
+          "tier": "primary",
+          "priority": 920,
+          "worldAnchor": {
+            "x": 2100,
+            "y": 2250
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 380,
+            "y": 208
+          },
+          "box": {
+            "x": 341,
+            "y": 192.4,
+            "width": 78,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 78,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "central-avenue",
+          "layer": "arterial",
+          "text": "中央大道",
+          "tier": "primary",
+          "priority": 800,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 1150
+          },
+          "offsetPixels": {
+            "x": 14,
+            "y": 0
+          },
+          "anchor": {
+            "x": 490,
+            "y": 450
+          },
+          "box": {
+            "x": 452,
+            "y": 434.4,
+            "width": 104,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 104,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "river-expressway",
+          "layer": "arterial",
+          "text": "滨河快速路",
+          "tier": "primary",
+          "priority": 760,
+          "worldAnchor": {
+            "x": 1550,
+            "y": 2650
+          },
+          "offsetPixels": {
+            "x": -24,
+            "y": 0
+          },
+          "anchor": {
+            "x": 259,
+            "y": 120
+          },
+          "box": {
+            "x": 170,
+            "y": 104.4,
+            "width": 130,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 130,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "north-bank",
+          "layer": "place",
+          "text": "北岸区",
+          "tier": "secondary",
+          "priority": 610,
+          "worldAnchor": {
+            "x": 2800,
+            "y": 2600
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 534,
+            "y": 131
+          },
+          "box": {
+            "x": 507,
+            "y": 120.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "qingliu",
+          "layer": "place",
+          "text": "青柳区",
+          "tier": "secondary",
+          "priority": 580,
+          "worldAnchor": {
+            "x": 3500,
+            "y": 2250
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 688,
+            "y": 208
+          },
+          "box": {
+            "x": 661,
+            "y": 197.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "south-port",
+          "layer": "place",
+          "text": "南港",
+          "tier": "secondary",
+          "priority": 560,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 720
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 490,
+            "y": 544.6
+          },
+          "box": {
+            "x": 472,
+            "y": 533.8000000000001,
+            "width": 36,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 36,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "north-ring",
+          "layer": "arterial",
+          "text": "北环大道",
+          "tier": "secondary",
+          "priority": 520,
+          "worldAnchor": {
+            "x": 3450,
+            "y": 2480
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 677,
+            "y": 157.4
+          },
+          "box": {
+            "x": 641,
+            "y": 146.6,
+            "width": 72,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 72,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "east-road",
+          "layer": "arterial",
+          "text": "东港路",
+          "tier": "secondary",
+          "priority": 500,
+          "worldAnchor": {
+            "x": 3690,
+            "y": 2050
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 729.8,
+            "y": 252
+          },
+          "box": {
+            "x": 702.8,
+            "y": 241.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "station",
+          "layer": "poi",
+          "text": "云川站",
+          "tier": "secondary",
+          "priority": 500,
+          "worldAnchor": {
+            "x": 3100,
+            "y": 2000
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 600,
+            "y": 263
+          },
+          "box": {
+            "x": 573,
+            "y": 252.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        },
+        {
+          "featureId": "west-road",
+          "layer": "arterial",
+          "text": "西山路",
+          "tier": "secondary",
+          "priority": 460,
+          "worldAnchor": {
+            "x": 1360,
+            "y": 1850
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 217.2,
+            "y": 296
+          },
+          "box": {
+            "x": 190.2,
+            "y": 285.2,
+            "width": 54,
+            "height": 21.599999999999998
+          },
+          "metrics": {
+            "width": 54,
+            "height": 21.599999999999998,
+            "baseline": 14.4
+          },
+          "style": {
+            "fontSize": 18,
+            "weight": 600
+          }
+        }
+      ],
+      "hiddenLabels": [
+        {
+          "featureId": "old-town",
+          "layer": "place",
+          "text": "旧城",
+          "tier": "tertiary",
+          "priority": 320,
+          "worldAnchor": {
+            "x": 1850,
+            "y": 1600
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "wutong-street",
+          "layer": "local-road",
+          "text": "梧桐街",
+          "tier": "tertiary",
+          "priority": 230,
+          "worldAnchor": {
+            "x": 3020,
+            "y": 2050
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "academy-lane",
+          "layer": "local-road",
+          "text": "书院巷",
+          "tier": "tertiary",
+          "priority": 220,
+          "worldAnchor": {
+            "x": 2550,
+            "y": 1250
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "harbor-road",
+          "layer": "local-road",
+          "text": "港前路",
+          "tier": "tertiary",
+          "priority": 210,
+          "worldAnchor": {
+            "x": 2850,
+            "y": 680
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "museum",
+          "layer": "poi",
+          "text": "云川博物馆",
+          "tier": "tertiary",
+          "priority": 190,
+          "worldAnchor": {
+            "x": 3150,
+            "y": 1500
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "university",
+          "layer": "place",
+          "text": "云川大学",
+          "tier": "tertiary",
+          "priority": 180,
+          "worldAnchor": {
+            "x": 2200,
+            "y": 2070
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "plaza",
+          "layer": "poi",
+          "text": "市民广场",
+          "tier": "tertiary",
+          "priority": 170,
+          "worldAnchor": {
+            "x": 2450,
+            "y": 2100
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "wharf",
+          "layer": "poi",
+          "text": "云川码头",
+          "tier": "tertiary",
+          "priority": 150,
+          "worldAnchor": {
+            "x": 2250,
+            "y": 760
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "bookshop",
+          "layer": "poi",
+          "text": "云川书店",
+          "tier": "tertiary",
+          "priority": 120,
+          "worldAnchor": {
+            "x": 3170,
+            "y": 1510
+          },
+          "reason": "tier"
+        }
+      ],
+      "legend": [
+        {
+          "layer": "district",
+          "name": "行政区",
+          "color": "#d6c6a5",
+          "kind": "polygon",
+          "totalLabels": 0,
+          "visibleLabels": 0,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "water",
+          "name": "水系",
+          "color": "#9cc9df",
+          "kind": "polygon",
+          "totalLabels": 1,
+          "visibleLabels": 1,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "park",
+          "name": "绿地",
+          "color": "#afc99a",
+          "kind": "polygon",
+          "totalLabels": 0,
+          "visibleLabels": 0,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "arterial",
+          "name": "主干道",
+          "color": "#d45d3e",
+          "kind": "polyline",
+          "totalLabels": 5,
+          "visibleLabels": 5,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "local-road",
+          "name": "支路",
+          "color": "#aaa69d",
+          "kind": "polyline",
+          "totalLabels": 3,
+          "visibleLabels": 0,
+          "hiddenLabels": 3
+        },
+        {
+          "layer": "place",
+          "name": "地名",
+          "color": "#30353a",
+          "kind": "point",
+          "totalLabels": 6,
+          "visibleLabels": 4,
+          "hiddenLabels": 2
+        },
+        {
+          "layer": "poi",
+          "name": "兴趣点",
+          "color": "#795b8f",
+          "kind": "point",
+          "totalLabels": 5,
+          "visibleLabels": 1,
+          "hiddenLabels": 4
+        }
+      ]
+    },
+    {
+      "view": {
+        "id": "small",
+        "title": "小图 · 全市",
+        "tier": "small",
+        "width": 760,
+        "height": 540,
+        "center": {
+          "x": 2600,
+          "y": 1650
+        },
+        "pixelsPerWorldUnit": 0.13,
+        "background": "#f2eee2",
+        "labelCollisionPadding": 6
+      },
+      "labels": [
+        {
+          "featureId": "city",
+          "layer": "place",
+          "text": "云川市",
+          "tier": "primary",
+          "priority": 1000,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 1650
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 380,
+            "y": 270
+          },
+          "box": {
+            "x": 333.5,
+            "y": 252,
+            "width": 93,
+            "height": 36
+          },
+          "metrics": {
+            "width": 93,
+            "height": 36,
+            "baseline": 24
+          },
+          "style": {
+            "fontSize": 30,
+            "weight": 700,
+            "letterSpacing": 1
+          }
+        },
+        {
+          "featureId": "yun-river",
+          "layer": "water",
+          "text": "云川江",
+          "tier": "primary",
+          "priority": 920,
+          "worldAnchor": {
+            "x": 2100,
+            "y": 2250
+          },
+          "offsetPixels": {
+            "x": 0,
+            "y": 0
+          },
+          "anchor": {
+            "x": 315,
+            "y": 192
+          },
+          "box": {
+            "x": 276,
+            "y": 176.4,
+            "width": 78,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 78,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "central-avenue",
+          "layer": "arterial",
+          "text": "中央大道",
+          "tier": "primary",
+          "priority": 800,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 1150
+          },
+          "offsetPixels": {
+            "x": 14,
+            "y": 0
+          },
+          "anchor": {
+            "x": 380,
+            "y": 335
+          },
+          "box": {
+            "x": 342,
+            "y": 319.4,
+            "width": 104,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 104,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        },
+        {
+          "featureId": "river-expressway",
+          "layer": "arterial",
+          "text": "滨河快速路",
+          "tier": "primary",
+          "priority": 760,
+          "worldAnchor": {
+            "x": 1550,
+            "y": 2650
+          },
+          "offsetPixels": {
+            "x": -24,
+            "y": 0
+          },
+          "anchor": {
+            "x": 243.5,
+            "y": 140
+          },
+          "box": {
+            "x": 154.5,
+            "y": 124.4,
+            "width": 130,
+            "height": 31.2
+          },
+          "metrics": {
+            "width": 130,
+            "height": 31.2,
+            "baseline": 20.8
+          },
+          "style": {
+            "fontSize": 26,
+            "weight": 700
+          }
+        }
+      ],
+      "hiddenLabels": [
+        {
+          "featureId": "north-bank",
+          "layer": "place",
+          "text": "北岸区",
+          "tier": "secondary",
+          "priority": 610,
+          "worldAnchor": {
+            "x": 2800,
+            "y": 2600
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "qingliu",
+          "layer": "place",
+          "text": "青柳区",
+          "tier": "secondary",
+          "priority": 580,
+          "worldAnchor": {
+            "x": 3500,
+            "y": 2250
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "south-port",
+          "layer": "place",
+          "text": "南港",
+          "tier": "secondary",
+          "priority": 560,
+          "worldAnchor": {
+            "x": 2600,
+            "y": 720
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "north-ring",
+          "layer": "arterial",
+          "text": "北环大道",
+          "tier": "secondary",
+          "priority": 520,
+          "worldAnchor": {
+            "x": 3450,
+            "y": 2480
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "east-road",
+          "layer": "arterial",
+          "text": "东港路",
+          "tier": "secondary",
+          "priority": 500,
+          "worldAnchor": {
+            "x": 3690,
+            "y": 2050
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "station",
+          "layer": "poi",
+          "text": "云川站",
+          "tier": "secondary",
+          "priority": 500,
+          "worldAnchor": {
+            "x": 3100,
+            "y": 2000
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "west-road",
+          "layer": "arterial",
+          "text": "西山路",
+          "tier": "secondary",
+          "priority": 460,
+          "worldAnchor": {
+            "x": 1360,
+            "y": 1850
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "old-town",
+          "layer": "place",
+          "text": "旧城",
+          "tier": "tertiary",
+          "priority": 320,
+          "worldAnchor": {
+            "x": 1850,
+            "y": 1600
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "wutong-street",
+          "layer": "local-road",
+          "text": "梧桐街",
+          "tier": "tertiary",
+          "priority": 230,
+          "worldAnchor": {
+            "x": 3020,
+            "y": 2050
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "academy-lane",
+          "layer": "local-road",
+          "text": "书院巷",
+          "tier": "tertiary",
+          "priority": 220,
+          "worldAnchor": {
+            "x": 2550,
+            "y": 1250
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "harbor-road",
+          "layer": "local-road",
+          "text": "港前路",
+          "tier": "tertiary",
+          "priority": 210,
+          "worldAnchor": {
+            "x": 2850,
+            "y": 680
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "museum",
+          "layer": "poi",
+          "text": "云川博物馆",
+          "tier": "tertiary",
+          "priority": 190,
+          "worldAnchor": {
+            "x": 3150,
+            "y": 1500
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "university",
+          "layer": "place",
+          "text": "云川大学",
+          "tier": "tertiary",
+          "priority": 180,
+          "worldAnchor": {
+            "x": 2200,
+            "y": 2070
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "plaza",
+          "layer": "poi",
+          "text": "市民广场",
+          "tier": "tertiary",
+          "priority": 170,
+          "worldAnchor": {
+            "x": 2450,
+            "y": 2100
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "wharf",
+          "layer": "poi",
+          "text": "云川码头",
+          "tier": "tertiary",
+          "priority": 150,
+          "worldAnchor": {
+            "x": 2250,
+            "y": 760
+          },
+          "reason": "tier"
+        },
+        {
+          "featureId": "bookshop",
+          "layer": "poi",
+          "text": "云川书店",
+          "tier": "tertiary",
+          "priority": 120,
+          "worldAnchor": {
+            "x": 3170,
+            "y": 1510
+          },
+          "reason": "tier"
+        }
+      ],
+      "legend": [
+        {
+          "layer": "district",
+          "name": "行政区",
+          "color": "#d6c6a5",
+          "kind": "polygon",
+          "totalLabels": 0,
+          "visibleLabels": 0,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "water",
+          "name": "水系",
+          "color": "#9cc9df",
+          "kind": "polygon",
+          "totalLabels": 1,
+          "visibleLabels": 1,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "park",
+          "name": "绿地",
+          "color": "#afc99a",
+          "kind": "polygon",
+          "totalLabels": 0,
+          "visibleLabels": 0,
+          "hiddenLabels": 0
+        },
+        {
+          "layer": "arterial",
+          "name": "主干道",
+          "color": "#d45d3e",
+          "kind": "polyline",
+          "totalLabels": 5,
+          "visibleLabels": 2,
+          "hiddenLabels": 3
+        },
+        {
+          "layer": "local-road",
+          "name": "支路",
+          "color": "#aaa69d",
+          "kind": "polyline",
+          "totalLabels": 3,
+          "visibleLabels": 0,
+          "hiddenLabels": 3
+        },
+        {
+          "layer": "place",
+          "name": "地名",
+          "color": "#30353a",
+          "kind": "point",
+          "totalLabels": 6,
+          "visibleLabels": 1,
+          "hiddenLabels": 5
+        },
+        {
+          "layer": "poi",
+          "name": "兴趣点",
+          "color": "#795b8f",
+          "kind": "point",
+          "totalLabels": 5,
+          "visibleLabels": 0,
+          "hiddenLabels": 5
+        }
+      ]
+    }
+  ]
+}

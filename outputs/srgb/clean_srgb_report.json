@@ -1,0 +1,155 @@
+{
+  "mesh": "clean_srgb.ply",
+  "declaredColorSpace": "sRGB",
+  "assumedColorSpace": "sRGB",
+  "declarationMissing": false,
+  "mislabeled": false,
+  "totalVertices": 36,
+  "issueVertices": 0,
+  "counts": {
+    "alpha": 0,
+    "colorspace": 0,
+    "range": 0
+  },
+  "issues": [],
+  "transparentVertices": [
+    {
+      "vertex": 0,
+      "kinds": "ok",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7a8d459"
+    },
+    {
+      "vertex": 6,
+      "kinds": "ok",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7abd459"
+    },
+    {
+      "vertex": 12,
+      "kinds": "ok",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7b0d459"
+    },
+    {
+      "vertex": 18,
+      "kinds": "ok",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7b7d459"
+    },
+    {
+      "vertex": 24,
+      "kinds": "ok",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7c0d459"
+    },
+    {
+      "vertex": 30,
+      "kinds": "ok",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7cad459"
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "mesh": "broken_missing.ply",
+  "declaredColorSpace": "Unknown",
+  "assumedColorSpace": "sRGB",
+  "declarationMissing": true,
+  "mislabeled": false,
+  "totalVertices": 36,
+  "issueVertices": 36,
+  "counts": {
+    "alpha": 2,
+    "colorspace": 36,
+    "range": 4
+  },
+  "issues": [
+    {
+      "vertex": 0,
+      "kinds": "range+colorspace",
+      "rgb": [
+        {
+          "raw": 1.6,
+          "fixed": 1,
+          "reason": "value above 1 clamped to 1"
+        },
+        {
+          "raw": 0.2,
+          "fixed": 0.2
+        },
+        {
+          "raw": 0.9,
+          "fixed": 0.9
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#dea8d459"
+    },
+    {
+      "vertex": 1,
+      "kinds": "range+colorspace",
+      "rgb": [
+        {
+          "raw": 0.29,
+          "fixed": 0.29
+        },
+        {
+          "raw": -0.4,
+          "fixed": 0,
+          "reason": "negative value clamped to 0"
+        },
+        {
+          "raw": 0.8200000000000001,
+          "fixed": 0.8200000000000001
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 2,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.42999999999999994,
+          "fixed": 0.42999999999999994
+        },
+        {
+          "raw": 0.2,
+          "fixed": 0.2
+        },
+        {
+          "raw": 0.74,
+          "fixed": 0.74
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 3,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.57,
+          "fixed": 0.57
+        },
+        {
+          "raw": 0.2,
+          "fixed": 0.2
+        },
+        {
+          "raw": 0.66,
+          "fixed": 0.66
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 4,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.71,
+          "fixed": 0.71
+        },
+        {
+          "raw": 0.2,
+          "fixed": 0.2
+        },
+        {
+          "raw": 0.58,
+          "fixed": 0.58
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 5,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.85,
+          "fixed": 0.85
+        },
+        {
+          "raw": 0.2,
+          "fixed": 0.2
+        },
+        {
+          "raw": 0.5,
+          "fixed": 0.5
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 6,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.15,
+          "fixed": 0.15
+        },
+        {
+          "raw": 0.32,
+          "fixed": 0.32
+        },
+        {
+          "raw": 0.9,
+          "fixed": 0.9
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7abd459"
+    },
+    {
+      "vertex": 7,
+      "kinds": "range+colorspace",
+      "rgb": [
+        {
+          "raw": 0.29,
+          "fixed": 0.29
+        },
+        {
+          "raw": 0.32,
+          "fixed": 0.32
+        },
+        {
+          "raw": -9999,
+          "fixed": 0,
+          "reason": "NaN replaced with 0"
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 8,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.42999999999999994,
+          "fixed": 0.42999999999999994
+        },
+        {
+          "raw": 0.32,
+          "fixed": 0.32
+        },
+        {
+          "raw": 0.74,
+          "fixed": 0.74
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 9,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.57,
+          "fixed": 0.57
+        },
+        {
+          "raw": 0.32,
+          "fixed": 0.32
+        },
+        {
+          "raw": 0.66,
+          "fixed": 0.66
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 10,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.71,
+          "fixed": 0.71
+        },
+        {
+          "raw": 0.32,
+          "fixed": 0.32
+        },
+        {
+          "raw": 0.58,
+          "fixed": 0.58
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 11,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.85,
+          "fixed": 0.85
+        },
+        {
+          "raw": 0.32,
+          "fixed": 0.32
+        },
+        {
+          "raw": 0.5,
+          "fixed": 0.5
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 12,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.15,
+          "fixed": 0.15
+        },
+        {
+          "raw": 0.44,
+          "fixed": 0.44
+        },
+        {
+          "raw": 0.9,
+          "fixed": 0.9
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7b0d459"
+    },
+    {
+      "vertex": 13,
+      "kinds": "alpha+colorspace",
+      "rgb": [
+        {
+          "raw": 0.29,
+          "fixed": 0.29
+        },
+        {
+          "raw": 0.44,
+          "fixed": 0.44
+        },
+        {
+          "raw": 0.8200000000000001,
+          "fixed": 0.8200000000000001
+        }
+      ],
+      "alpha": {
+        "raw": -0.8,
+        "fixed": 0,
+        "reason": "negative alpha clamped to 0"
+      },
+      "blendedRGBA": "#c9c9c900"
+    },
+    {
+      "vertex": 14,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.42999999999999994,
+          "fixed": 0.42999999999999994
+        },
+        {
+          "raw": 0.44,
+          "fixed": 0.44
+        },
+        {
+          "raw": 0.74,
+          "fixed": 0.74
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 15,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.57,
+          "fixed": 0.57
+        },
+        {
+          "raw": 0.44,
+          "fixed": 0.44
+        },
+        {
+          "raw": 0.66,
+          "fixed": 0.66
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 16,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.71,
+          "fixed": 0.71
+        },
+        {
+          "raw": 0.44,
+          "fixed": 0.44
+        },
+        {
+          "raw": 0.58,
+          "fixed": 0.58
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 17,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.85,
+          "fixed": 0.85
+        },
+        {
+          "raw": 0.44,
+          "fixed": 0.44
+        },
+        {
+          "raw": 0.5,
+          "fixed": 0.5
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 18,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.15,
+          "fixed": 0.15
+        },
+        {
+          "raw": 0.56,
+          "fixed": 0.56
+        },
+        {
+          "raw": 0.9,
+          "fixed": 0.9
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7b7d459"
+    },
+    {
+      "vertex": 19,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.29,
+          "fixed": 0.29
+        },
+        {
+          "raw": 0.56,
+          "fixed": 0.56
+        },
+        {
+          "raw": 0.8200000000000001,
+          "fixed": 0.8200000000000001
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 20,
+      "kinds": "alpha+colorspace",
+      "rgb": [
+        {
+          "raw": 0.42999999999999994,
+          "fixed": 0.42999999999999994
+        },
+        {
+          "raw": 0.56,
+          "fixed": 0.56
+        },
+        {
+          "raw": 0.74,
+          "fixed": 0.74
+        }
+      ],
+      "alpha": {
+        "raw": 1.25,
+        "fixed": 1,
+        "reason": "alpha above 1 clamped to 1"
+      }
+    },
+    {
+      "vertex": 21,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.57,
+          "fixed": 0.57
+        },
+        {
+          "raw": 0.56,
+          "fixed": 0.56
+        },
+        {
+          "raw": 0.66,
+          "fixed": 0.66
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 22,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.71,
+          "fixed": 0.71
+        },
+        {
+          "raw": 0.56,
+          "fixed": 0.56
+        },
+        {
+          "raw": 0.58,
+          "fixed": 0.58
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 23,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.85,
+          "fixed": 0.85
+        },
+        {
+          "raw": 0.56,
+          "fixed": 0.56
+        },
+        {
+          "raw": 0.5,
+          "fixed": 0.5
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 24,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.15,
+          "fixed": 0.15
+        },
+        {
+          "raw": 0.6799999999999999,
+          "fixed": 0.6799999999999999
+        },
+        {
+          "raw": 0.9,
+          "fixed": 0.9
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7c0d459"
+    },
+    {
+      "vertex": 25,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.29,
+          "fixed": 0.29
+        },
+        {
+          "raw": 0.6799999999999999,
+          "fixed": 0.6799999999999999
+        },
+        {
+          "raw": 0.8200000000000001,
+          "fixed": 0.8200000000000001
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 26,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.42999999999999994,
+          "fixed": 0.42999999999999994
+        },
+        {
+          "raw": 0.6799999999999999,
+          "fixed": 0.6799999999999999
+        },
+        {
+          "raw": 0.74,
+          "fixed": 0.74
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 27,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.57,
+          "fixed": 0.57
+        },
+        {
+          "raw": 0.6799999999999999,
+          "fixed": 0.6799999999999999
+        },
+        {
+          "raw": 0.66,
+          "fixed": 0.66
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 28,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.71,
+          "fixed": 0.71
+        },
+        {
+          "raw": 0.6799999999999999,
+          "fixed": 0.6799999999999999
+        },
+        {
+          "raw": 0.58,
+          "fixed": 0.58
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 29,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.85,
+          "fixed": 0.85
+        },
+        {
+          "raw": 0.6799999999999999,
+          "fixed": 0.6799999999999999
+        },
+        {
+          "raw": 0.5,
+          "fixed": 0.5
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 30,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.15,
+          "fixed": 0.15
+        },
+        {
+          "raw": 0.8,
+          "fixed": 0.8
+        },
+        {
+          "raw": 0.9,
+          "fixed": 0.9
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7cad459"
+    },
+    {
+      "vertex": 31,
+      "kinds": "range+colorspace",
+      "rgb": [
+        {
+          "raw": 9999,
+          "fixed": 1,
+          "reason": "+Inf clamped to 1"
+        },
+        {
+          "raw": 0.8,
+          "fixed": 0.8
+        },
+        {
+          "raw": 0.8200000000000001,
+          "fixed": 0.8200000000000001
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 32,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.42999999999999994,
+          "fixed": 0.42999999999999994
+        },
+        {
+          "raw": 0.8,
+          "fixed": 0.8
+        },
+        {
+          "raw": 0.74,
+          "fixed": 0.74
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 33,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.57,
+          "fixed": 0.57
+        },
+        {
+          "raw": 0.8,
+          "fixed": 0.8
+        },
+        {
+          "raw": 0.66,
+          "fixed": 0.66
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 34,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.71,
+          "fixed": 0.71
+        },
+        {
+          "raw": 0.8,
+          "fixed": 0.8
+        },
+        {
+          "raw": 0.58,
+          "fixed": 0.58
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    },
+    {
+      "vertex": 35,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0.85,
+          "fixed": 0.85
+        },
+        {
+          "raw": 0.8,
+          "fixed": 0.8
+        },
+        {
+          "raw": 0.5,
+          "fixed": 0.5
+        }
+      ],
+      "alpha": {
+        "raw": 1,
+        "fixed": 1
+      }
+    }
+  ],
+  "transparentVertices": [
+    {
+      "vertex": 0,
+      "kinds": "range+colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#dea8d459"
+    },
+    {
+      "vertex": 6,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7abd459"
+    },
+    {
+      "vertex": 12,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7b0d459"
+    },
+    {
+      "vertex": 13,
+      "kinds": "alpha+colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": -0.8,
+        "fixed": 0,
+        "reason": "negative alpha clamped to 0"
+      },
+      "blendedRGBA": "#c9c9c900"
+    },
+    {
+      "vertex": 18,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7b7d459"
+    },
+    {
+      "vertex": 24,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7c0d459"
+    },
+    {
+      "vertex": 30,
+      "kinds": "colorspace",
+      "rgb": [
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        },
+        {
+          "raw": 0,
+          "fixed": 0
+        }
+      ],
+      "alpha": {
+        "raw": 0.35,
+        "fixed": 0.35
+      },
+      "blendedRGBA": "#a7cad459"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+vertex color report: clean_linear.ply
+declared color space : Linear
+assumed color space  : Linear
+vertices total/flagged: 36 / 0
+range=0 alpha=0 colorspace=0
+

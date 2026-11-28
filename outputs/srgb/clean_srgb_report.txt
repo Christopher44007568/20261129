@@ -1,0 +1,14 @@
+vertex color report: clean_srgb.ply
+declared color space : sRGB
+assumed color space  : sRGB
+vertices total/flagged: 36 / 0
+range=0 alpha=0 colorspace=0
+
+
+transparent vertices (final blended over checkerboard):
+  vertex 0 alpha=0.3500 -> #a7a8d459
+  vertex 6 alpha=0.3500 -> #a7abd459
+  vertex 12 alpha=0.3500 -> #a7b0d459
+  vertex 18 alpha=0.3500 -> #a7b7d459
+  vertex 24 alpha=0.3500 -> #a7c0d459
+  vertex 30 alpha=0.3500 -> #a7cad459

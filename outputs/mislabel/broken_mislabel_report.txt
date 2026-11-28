@@ -1,0 +1,65 @@
+vertex color report: broken_mislabel.ply
+declared color space : Linear
+assumed color space  : sRGB
+declaration          : MISLABELED - expected sRGB
+vertices total/flagged: 36 / 36
+range=4 alpha=2 colorspace=36
+
+vertex 0 [range+colorspace]
+  R: 1.6000 -> 1.0000 (value above 1 clamped to 1)
+  final blended display color: #dea8d459
+vertex 1 [range+colorspace]
+  G: -0.4000 -> 0.0000 (negative value clamped to 0)
+vertex 2 [colorspace]
+vertex 3 [colorspace]
+vertex 4 [colorspace]
+vertex 5 [colorspace]
+vertex 6 [colorspace]
+  final blended display color: #a7abd459
+vertex 7 [range+colorspace]
+  B: NaN -> 0.0000 (NaN replaced with 0)
+vertex 8 [colorspace]
+vertex 9 [colorspace]
+vertex 10 [colorspace]
+vertex 11 [colorspace]
+vertex 12 [colorspace]
+  final blended display color: #a7b0d459
+vertex 13 [alpha+colorspace]
+  A: -0.8000 -> 0.0000 (negative alpha clamped to 0)
+  final blended display color: #c9c9c900
+vertex 14 [colorspace]
+vertex 15 [colorspace]
+vertex 16 [colorspace]
+vertex 17 [colorspace]
+vertex 18 [colorspace]
+  final blended display color: #a7b7d459
+vertex 19 [colorspace]
+vertex 20 [alpha+colorspace]
+  A: 1.2500 -> 1.0000 (alpha above 1 clamped to 1)
+vertex 21 [colorspace]
+vertex 22 [colorspace]
+vertex 23 [colorspace]
+vertex 24 [colorspace]
+  final blended display color: #a7c0d459
+vertex 25 [colorspace]
+vertex 26 [colorspace]
+vertex 27 [colorspace]
+vertex 28 [colorspace]
+vertex 29 [colorspace]
+vertex 30 [colorspace]
+  final blended display color: #a7cad459
+vertex 31 [range+colorspace]
+  R: +Inf -> 1.0000 (+Inf clamped to 1)
+vertex 32 [colorspace]
+vertex 33 [colorspace]
+vertex 34 [colorspace]
+vertex 35 [colorspace]
+
+transparent vertices (final blended over checkerboard):
+  vertex 0 alpha=0.3500 -> #dea8d459
+  vertex 6 alpha=0.3500 -> #a7abd459
+  vertex 12 alpha=0.3500 -> #a7b0d459
+  vertex 13 alpha=0.0000 -> #c9c9c900
+  vertex 18 alpha=0.3500 -> #a7b7d459
+  vertex 24 alpha=0.3500 -> #a7c0d459
+  vertex 30 alpha=0.3500 -> #a7cad459

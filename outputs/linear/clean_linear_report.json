@@ -1,0 +1,15 @@
+{
+  "mesh": "clean_linear.ply",
+  "declaredColorSpace": "Linear",
+  "assumedColorSpace": "Linear",
+  "declarationMissing": false,
+  "mislabeled": false,
+  "totalVertices": 36,
+  "issueVertices": 0,
+  "counts": {
+    "alpha": 0,
+    "colorspace": 0,
+    "range": 0
+  },
+  "issues": []
+}

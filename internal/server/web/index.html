@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>OBJ Winding Lab</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="OBJ Winding Lab">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M16 2 29 9.5v15L16 30 3 22.5v-13L16 2Z"/><path d="m3 9.5 13 7.6 13-7.6M16 17.1V30"/></svg>
+      </span>
+      <span>
+        <strong>OBJ WINDING LAB</strong>
+        <small>geometry audit / repair</small>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="runtime-pill"><i></i> Go · stdlib only</span>
+      <input id="fileInput" type="file" accept=".obj,text/plain" hidden>
+      <button class="button ghost" id="demoButton" type="button">Load demo</button>
+      <button class="button secondary" id="uploadButton" type="button">Open OBJ</button>
+      <button class="button primary" id="downloadButton" type="button" disabled>
+        Download fixed
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="intro-copy">
+        <span class="eyebrow"><b>01</b> surface diagnostics</span>
+        <h1>Find the faces that<br><em>face the wrong way.</em></h1>
+        <p>Topology-aware winding repair, normal agreement checks, and UV island chirality analysis. Legal mirrored charts stay mirrored.</p>
+      </div>
+      <div class="file-summary">
+        <div class="file-line">
+          <span class="file-icon" aria-hidden="true">OBJ</span>
+          <div>
+            <strong id="modelName">Loading demo…</strong>
+            <span id="modelMeta">computing audit</span>
+          </div>
+          <span class="status-chip" id="statusChip">working</span>
+        </div>
+        <div class="metric-grid">
+          <div class="metric"><span>triangles</span><strong id="statTriangles">—</strong><small id="statFaces">— faces</small></div>
+          <div class="metric danger"><span>winding</span><strong id="statWinding">—</strong><small>repaired</small></div>
+          <div class="metric violet"><span>normals</span><strong id="statNormals">—</strong><small>realigned</small></div>
+          <div class="metric cyan"><span>UV</span><strong id="statUV">—</strong><small id="statIslands">— islands</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="workspace-bar">
+        <div class="view-tabs" role="group" aria-label="Display options">
+          <label class="switch"><input id="cullToggle" type="checkbox" checked><span></span>backface cull</label>
+          <label class="switch"><input id="wireToggle" type="checkbox" checked><span></span>wireframe</label>
+        </div>
+        <div class="legend" aria-label="Issue colors">
+          <span><i class="dot winding"></i>winding</span>
+          <span><i class="dot normal"></i>normal</span>
+          <span><i class="dot uv"></i>uv</span>
+          <span><i class="dot degenerate"></i>degenerate</span>
+        </div>
+        <button class="icon-button" id="resetView" type="button" title="Reset camera" aria-label="Reset camera">
+          <svg viewBox="0 0 20 20"><path d="M4 7a7 7 0 1 1-1 6M4 7V3m0 4h4"/></svg>
+          reset view
+        </button>
+      </div>
+
+      <div class="view-grid">
+        <article class="view-card" data-view="original">
+          <div class="view-head">
+            <span class="view-index">A</span>
+            <div><h2>Original</h2><p>as authored</p></div>
+            <span class="view-badge" id="badgeOriginal">raw</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="canvasOriginal" aria-label="Original OBJ render"></canvas>
+            <div class="canvas-note">Right-handed · CCW front</div>
+          </div>
+        </article>
+
+        <article class="view-card" data-view="corrected">
+          <div class="view-head">
+            <span class="view-index">B</span>
+            <div><h2>Corrected</h2><p>topology repaired</p></div>
+            <span class="view-badge good" id="badgeCorrected">ready</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="canvasCorrected" aria-label="Corrected OBJ render"></canvas>
+            <div class="canvas-note">Normals and UVs reconciled</div>
+          </div>
+        </article>
+
+        <article class="view-card fault" data-view="fault">
+          <div class="view-head">
+            <span class="view-index">C</span>
+            <div><h2>Fault map</h2><p>problem faces</p></div>
+            <span class="view-badge danger" id="badgeFault">scan</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="canvasFault" aria-label="Error face visualization"></canvas>
+            <div class="canvas-note">All faces · issue tint</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="inspector">
+      <article class="panel">
+        <div class="panel-head">
+          <div><span class="eyebrow"><b>02</b> breakdown</span><h3>Audit report</h3></div>
+          <span class="mono" id="fixedCount">0 repaired</span>
+        </div>
+        <div class="report-row">
+          <div><span>Degenerate</span><strong id="reportDegenerate">0</strong></div>
+          <div><span>Winding fixes</span><strong id="reportWinding">0</strong></div>
+          <div><span>Normal fixes</span><strong id="reportNormal">0</strong></div>
+          <div><span>UV fixes</span><strong id="reportUV">0</strong></div>
+        </div>
+        <div class="warning-list" id="warningList" hidden></div>
+      </article>
+
+      <article class="panel uv-panel">
+        <div class="panel-head">
+          <div><span class="eyebrow"><b>03</b> texture space</span><h3>UV islands</h3></div>
+          <span class="mono" id="islandSummary">0 charts</span>
+        </div>
+        <div class="uv-layout">
+          <canvas id="canvasUV" aria-label="UV island layout"></canvas>
+          <div class="island-list" id="islandList"></div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div class="drop-overlay" id="dropOverlay" hidden>
+    <div><span>DROP OBJ</span><strong>release to inspect geometry</strong></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "width": 640,
+    "height": 480,
+    "focal": 520,
+    "yaw_degrees": 4.5,
+    "pitch_degrees": -0.8,
+    "dx": 11,
+    "dy": -1,
+    "dz": 0,
+    "splat_radius": 1,
+    "fill_radius": 40
+  },
+  "target_camera": {
+    "Width": 640,
+    "Height": 480,
+    "Focal": 520,
+    "CenterX": 320,
+    "CenterY": 240,
+    "Position": {
+      "X": 11,
+      "Y": -1,
+      "Z": 0
+    },
+    "Yaw": 0.07853981633974483,
+    "Pitch": -0.013962634015954637,
+    "Near": 1
+  },
+  "stats": {
+    "target_pixels": 307200,
+    "direct_pixels": 273840,
+    "hidden_layer_pixels": 5349,
+    "fallback_pixels": 0,
+    "unresolved_pixels": 0,
+    "exterior_pixels": 33360,
+    "hole_layer_counts": {
+      "1": 5349
+    },
+    "fallback_layer_counts": {},
+    "layer_palette": {
+      "1": "#34e18b"
+    }
+  },
+  "hole_mask": {
+    "encoding": "RGB = source-layer palette color; dimmed hue = nearest-neighbor fallback; red = unresolved; dark = no hole",
+    "legend": {
+      "layer 0": "#4aa2ff",
+      "layer 1": "#34e18b",
+      "layer 2": "#ffb040",
+      "layer 3": "#e163f2"
+    }
+  },
+  "elapsed_ms": 334,
+  "files": {
+    "holes": "holes.png",
+    "original": "original.png",
+    "report": "report.json",
+    "target": "target.png"
+  }
+}

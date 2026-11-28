@@ -1,0 +1,26 @@
+{
+  "width": 480,
+  "height": 360,
+  "yawSamples": 24,
+  "pitchSamples": 5,
+  "atlasFrames": 120,
+  "normalBytesPerPixel": 2,
+  "targetYaw": 34,
+  "targetPitch": 6,
+  "stats": {
+    "psnr": 27.008407827606003,
+    "meanColorError": 0.011082470921676177,
+    "coverageMismatch": 0.10254503481517974,
+    "nearEdgePixels": 847,
+    "farEdgePixels": 9407
+  },
+  "generatedFiles": [
+    "near.png",
+    "far.png",
+    "diff.png",
+    "comparison.png",
+    "atlas.png",
+    "normals.png",
+    "view-switch.gif"
+  ]
+}

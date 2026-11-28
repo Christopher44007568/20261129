@@ -1,0 +1,68 @@
+{
+  "width": 1600,
+  "height": 800,
+  "hfov_degrees": 160,
+  "camera_yaw_degrees": 3,
+  "translation_metres": [
+    0.28,
+    0,
+    0
+  ],
+  "raw_coverage": {
+    "total_pixels": 37977,
+    "fraction": 0.02966953125,
+    "components": 109,
+    "largest_component_pixels": 24000,
+    "max_horizontal_run": 67
+  },
+  "fill": {
+    "filled_pixels": 37977,
+    "horizontal_extension_pixels": 37977,
+    "vertical_extension_pixels": 0,
+    "fallback_pixels": 0,
+    "far_depth_preferred_pixels": 12894,
+    "remaining_pixels": 0
+  },
+  "horizon": {
+    "source_row": 431.5,
+    "max_abs_deviation_pixels": 0,
+    "mean_abs_deviation_pixels": 0
+  },
+  "parallax_samples": [
+    {
+      "layer": "cabin",
+      "longitude_degrees": -21,
+      "depth_meters": 42,
+      "shift_pixels": 33.557,
+      "relative_to_far_pixels": 3.557
+    },
+    {
+      "layer": "pine_mid",
+      "longitude_degrees": 26,
+      "depth_meters": 18,
+      "shift_pixels": 38.065,
+      "relative_to_far_pixels": 8.065
+    },
+    {
+      "layer": "pine_near",
+      "longitude_degrees": 41,
+      "depth_meters": 12.5,
+      "shift_pixels": 39.83,
+      "relative_to_far_pixels": 9.83
+    },
+    {
+      "layer": "pine_foreground",
+      "longitude_degrees": -55,
+      "depth_meters": 8.8,
+      "shift_pixels": 40.19,
+      "relative_to_far_pixels": 10.19
+    },
+    {
+      "layer": "boulder",
+      "longitude_degrees": -4,
+      "depth_meters": 6.8,
+      "shift_pixels": 53.454,
+      "relative_to_far_pixels": 23.454
+    }
+  ]
+}

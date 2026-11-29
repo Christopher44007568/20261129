@@ -1,0 +1,213 @@
+{
+  "healthyInstances": 1,
+  "mismatchedRecords": 8,
+  "orphanSlots": [
+    4
+  ],
+  "unusedSlots": [
+    5,
+    6,
+    7
+  ],
+  "slots": [
+    {
+      "slotId": 0,
+      "assignedToInstance": 0,
+      "referencedByRecords": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "healthy"
+    },
+    {
+      "slotId": 1,
+      "assignedToInstance": 1,
+      "referencedByRecords": [
+        4,
+        5
+      ],
+      "status": "misbound"
+    },
+    {
+      "slotId": 2,
+      "assignedToInstance": 2,
+      "referencedByRecords": [
+        6,
+        7
+      ],
+      "status": "misbound"
+    },
+    {
+      "slotId": 3,
+      "assignedToInstance": 3,
+      "referencedByRecords": [
+        8,
+        9
+      ],
+      "status": "misbound"
+    },
+    {
+      "slotId": 4,
+      "assignedToInstance": 4,
+      "referencedByRecords": [],
+      "status": "orphan"
+    },
+    {
+      "slotId": 5,
+      "assignedToInstance": -1,
+      "referencedByRecords": [],
+      "status": "unused"
+    },
+    {
+      "slotId": 6,
+      "assignedToInstance": -1,
+      "referencedByRecords": [],
+      "status": "unused"
+    },
+    {
+      "slotId": 7,
+      "assignedToInstance": -1,
+      "referencedByRecords": [],
+      "status": "unused"
+    }
+  ],
+  "records": [
+    {
+      "recordId": 0,
+      "instanceId": 0,
+      "expectedSlot": 0,
+      "boundSlot": 0,
+      "mismatch": false
+    },
+    {
+      "recordId": 1,
+      "instanceId": 0,
+      "expectedSlot": 0,
+      "boundSlot": 0,
+      "mismatch": false
+    },
+    {
+      "recordId": 2,
+      "instanceId": 1,
+      "expectedSlot": 1,
+      "boundSlot": 0,
+      "mismatch": true
+    },
+    {
+      "recordId": 3,
+      "instanceId": 1,
+      "expectedSlot": 1,
+      "boundSlot": 0,
+      "mismatch": true
+    },
+    {
+      "recordId": 4,
+      "instanceId": 2,
+      "expectedSlot": 2,
+      "boundSlot": 1,
+      "mismatch": true
+    },
+    {
+      "recordId": 5,
+      "instanceId": 2,
+      "expectedSlot": 2,
+      "boundSlot": 1,
+      "mismatch": true
+    },
+    {
+      "recordId": 6,
+      "instanceId": 3,
+      "expectedSlot": 3,
+      "boundSlot": 2,
+      "mismatch": true
+    },
+    {
+      "recordId": 7,
+      "instanceId": 3,
+      "expectedSlot": 3,
+      "boundSlot": 2,
+      "mismatch": true
+    },
+    {
+      "recordId": 8,
+      "instanceId": 4,
+      "expectedSlot": 4,
+      "boundSlot": 3,
+      "mismatch": true
+    },
+    {
+      "recordId": 9,
+      "instanceId": 4,
+      "expectedSlot": 4,
+      "boundSlot": 3,
+      "mismatch": true
+    }
+  ],
+  "instances": [
+    {
+      "instanceId": 0,
+      "expectedSlot": 0,
+      "meanDistance": 0,
+      "changedFraction": 0,
+      "healthy": true
+    },
+    {
+      "instanceId": 1,
+      "expectedSlot": 1,
+      "meanDistance": 0.02035484953339103,
+      "changedFraction": 0.9334090909090909,
+      "healthy": false
+    },
+    {
+      "instanceId": 2,
+      "expectedSlot": 2,
+      "meanDistance": 0.24948098982904968,
+      "changedFraction": 0.9279545454545455,
+      "healthy": false
+    },
+    {
+      "instanceId": 3,
+      "expectedSlot": 3,
+      "meanDistance": 0.053206057110904946,
+      "changedFraction": 0.9279545454545455,
+      "healthy": false
+    },
+    {
+      "instanceId": 4,
+      "expectedSlot": 4,
+      "meanDistance": 0.25917235795092436,
+      "changedFraction": 0.9288636363636363,
+      "healthy": false
+    }
+  ],
+  "correctMappingProbe": {
+    "editedSlot": 2,
+    "targetInstance": 2,
+    "isolated": true,
+    "bleedInstances": [],
+    "changedFractionByInstance": {
+      "0": 0,
+      "1": 0,
+      "2": 0.9504545454545454,
+      "3": 0,
+      "4": 0
+    }
+  },
+  "buggyMappingProbe": {
+    "editedSlot": 2,
+    "targetInstance": 2,
+    "isolated": false,
+    "bleedInstances": [
+      3
+    ],
+    "changedFractionByInstance": {
+      "0": 0,
+      "1": 0,
+      "2": 0.0225,
+      "3": 0.9279545454545455,
+      "4": 0
+    }
+  }
+}
